@@ -336,3 +336,9 @@ Kula is built for privacy-conscious infrastructure. It is a completely self-cont
 [metrics]: https://github.com/c0m4r/kula/blob/main/docs/dev/14-adding-metrics.md
 [packaging]: https://github.com/c0m4r/kula/blob/main/docs/dev/15-packaging.md
 [contributing]: https://github.com/c0m4r/kula/blob/main/docs/dev/16-contributing.md
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
