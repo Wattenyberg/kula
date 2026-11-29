@@ -342,3 +342,24 @@ Kula is built for privacy-conscious infrastructure. It is a completely self-cont
 本仓库资源仅供学习参考，请合理合规使用。
 使用中有疑问，可在 Issue 留言交流。
 感谢支持，欢迎 Star ⭐
+
+
+## Roadmap
+
+Here's what we're working on. Priorities may shift based on community feedback.
+
+### Q1 2026
+- [ ] WebSocket real-time updates
+- [ ] GraphQL API (parallel to REST)
+- [ ] Plugin system v1
+
+### Q2 2026
+- [ ] Multi-tenant support
+- [ ] SSO / OAuth2.0 integration
+- [ ] Mobile push notifications
+
+### Far Future
+- [ ] WASM compilation for edge deployment
+- [ ] AI-assisted auto-debugging
+
+Vote on features in our [roadmap discussions](https://github.com/Wattenyberg/kula/discussions).
